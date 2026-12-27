@@ -13,5 +13,3 @@ Jogo de Pedra, Papel e Tesoura contra a máquina, feito com HTML, CSS e JavaScri
 - CSS3
 - JavaScript (DOM, eventos e lógica do jogo)
 
-## Como rodar
-Abra o arquivo `index.html` no navegador.
